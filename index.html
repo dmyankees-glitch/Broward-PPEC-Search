@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PediStat Maps</title>
+<style>
+ *{box-sizing:border-box}
+ body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+   font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1f2933;
+   background:linear-gradient(160deg,#f4f7fb 0%,#e8eef6 100%);padding:24px}
+ .box{max-width:760px;width:100%}
+ h1{font-size:26px;margin:0 0 4px}
+ .sub{color:#7b8794;font-size:14px;margin-bottom:28px}
+ .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+ a.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #e4e7eb;
+   border-radius:14px;padding:22px;box-shadow:0 1px 4px rgba(31,41,51,.06);transition:.15s}
+ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(31,41,51,.12);border-color:#c6d4e8}
+ .ic{font-size:26px;margin-bottom:10px}
+ a.card b{display:block;font-size:16px;margin-bottom:6px}
+ a.card p{margin:0;font-size:13px;color:#52606d;line-height:1.5}
+ .badge{display:inline-block;margin-top:12px;font-size:11px;font-weight:600;padding:3px 10px;border-radius:20px}
+ .b1{background:#e7f5ec;color:#1e7d43}
+ .b2{background:#fce8ef;color:#b3134f}
+ footer{margin-top:26px;font-size:11px;color:#8a94a6}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>PediStat Maps</h1>
+  <div class="sub">Broward County, FL &middot; site planning &amp; market data</div>
+  <div class="cards">
+    <a class="card" href="patients.html">
+      <div class="ic">&#128205;</div>
+      <b>Patient Locations</b>
+      <p>30 de-identified patient locations with straight-line distances to the current Lauderhill site and the prospective Pompano Beach site.</p>
+      <span class="badge b1">Leaflet &middot; de-identified</span>
+    </a>
+    <a class="card" href="ppec-centers.html">
+      <div class="ic">&#127973;</div>
+      <b>PPEC Centers</b>
+      <p>All 27 licensed Prescribed Pediatric Extended Care centers in Broward County &mdash; 1,295 licensed beds &mdash; with searchable, sortable list.</p>
+      <span class="badge b2">deck.gl &middot; AHCA license data 7/7/2026</span>
+    </a>
+  </div>
+  <footer>Internal use &middot; PediStat</footer>
+</div>
+</body>
+</html>
